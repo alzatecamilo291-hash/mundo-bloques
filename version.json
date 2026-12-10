@@ -1,6 +1,6 @@
-{
-  "versionCode": 2,
-  "versionName": "1.1",
-  "url": "https://github.com/alzatecamilo291-hash/mundo-bloques/releases/download/v1.1/MundoBloques.apk",
-  "notas": "Guardado del mundo: lo que construya ya no se pierde al cerrar.\nAhora el juego se actualiza desde aqui, sin pasar el archivo a mano."
+﻿{
+    "versionCode":  3,
+    "versionName":  "1.2",
+    "url":  "https://github.com/alzatecamilo291-hash/mundo-bloques/releases/download/v1.2/MundoBloques.apk",
+    "notas":  "Arreglado el cierre al abrir el juego: el atlas de texturas intentaba pintar una casilla fuera de la imagen."
 }
